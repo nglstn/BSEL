@@ -1,0 +1,18 @@
+Package: BSEL
+Title: Bayesian Sequential Ensemble Learning
+Version: 0.1.0
+Authors@R: 
+    c(
+    person(given = "Nayiri", family = "Galestian Pour", role = "aut"),
+    person(given = "Soudabeh", family = "Shemehsavar", email = "soudabeh.shemehsavar@murdoch.edu.au", role = c("aut", "cre")))
+Description: Bayesian Sequential Ensemble Learning (BSEL) is a method for analyzing time-to-event data in high-dimensional feature spaces. BSEL applies a Bayesian framework to quantify the influence of features. In BSEL, each survival tree is built on a subspace of features according to a semi-stochastic procedure.  
+Imports: survival, randomForestSRC, survAUC, combinat
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+NeedsCompilation: no
+Packaged: 2025-08-30 07:18:52 UTC; Nayiri
+Author: Nayiri Galestian Pour [aut],
+  Soudabeh Shemehsavar [aut, cre]
+Maintainer: Soudabeh Shemehsavar <soudabeh.shemehsavar@murdoch.edu.au>
